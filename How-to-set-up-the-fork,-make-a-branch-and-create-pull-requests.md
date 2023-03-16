@@ -12,7 +12,8 @@ get the info from Ivette or Rachel for database, secret key and cloudinary (Cann
 
 In terminal add **pip3 install -r requirements.txt** this adds everything from the requirements into your workspace.
 ---
-
+the heroku link to the deployed project is 
+https://rising-women.herokuapp.com/
 
 Get started! Make your first PR
 
